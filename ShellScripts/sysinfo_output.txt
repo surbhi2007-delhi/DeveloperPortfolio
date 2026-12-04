@@ -1,0 +1,22 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Surbhi Kumari
+Roll Number: 2601420016
+Date: Fri Dec  4 07:10:43 UTC 2026
+
+CPU INFORMATION
+CPU Model: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz
+Number of Cores: 6
+
+MEMORY INFORMATION
+Total Memory: 9.6Gi
+Used Memory: 532Mi
+
+TOP 3 PROCESSES BY CPU USAGE
+    PID COMMAND         %CPU
+      1 systemd          0.0
+     86 systemd-udevd    0.0
+    116 networkd-dispat  0.0
+
+Report generated successfully.
